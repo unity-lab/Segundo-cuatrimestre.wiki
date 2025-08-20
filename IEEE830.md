@@ -14,8 +14,8 @@ rellenar
 
 Queda a disposicion el link para obtener el codigo fuente de la app:
 
-1.  **Clona el repositorio**: Abre tu terminal / bash segun prefieras y ejecuta este comando para descargar el código en tu equipo.
+**Link de documento por ejemplo drive**: registro de modificaciones del documento externo.
 
-    ```bash
-    git clone https://github.com/unity-lab/Segundo-cuatrimestre.git
-    ```
+    
+    colocar el hiperviculo del drive aqui
+   
