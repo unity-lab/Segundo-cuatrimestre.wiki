@@ -1,4 +1,4 @@
-# proyecto: SIGESA (sistema de gestion salud)
+# SIGESA (sistema de gestion salud)
 
 a continuacion se da cumplimientos a los estandares impuestos por la norma ieee830 en el presente proyecto.
 
@@ -38,7 +38,45 @@ En ella se exponen los antecedentes, marco teórico o referencial y razones que 
 
 ---
 
-### Link documentacion
+### situacion problematica
+
+Motivos por los cuales se opta por la realización de este proyecto. Qué demanda o vacancia cubre o mejora.
+
+---
+
+### desarrollo
+
+Actividades llevadas a cabo durante la indagación, tecnologías utilizadas, diseño de las experiencias, recolección y elaboración de los datos, métodos empleados.
+Planificación y ejecución de proyectos tecnológicos.
+
+---
+
+### resultados obtenidos
+
+presentacion de resultados
+
+---
+
+### conclusiones
+
+Constituyen las respuestas que propone el indagador para el problema con los datos recogidos, resultados obtenidos y propuesta teórica elaborada o aplicada. Deben redactarse en forma sencilla, exhibiendo concordancia con las hipótesis enunciadas, necesidades y objetivos planteados.
+
+---
+
+### ficha del documento
+
+| Columna 1 | Columna 2 | Columna 3 | Columna 4 |
+|---|---|---|---|
+| Fila 1 | Dato A | Dato B | Dato C |
+| Fila 2 | Dato D | Dato E | Dato F |
+| Fila 3 | Dato G | Dato H | Dato I |
+| Fila 4 | Dato J | Dato K | Dato L |
+| Fila 5 | Dato M | Dato N | Dato O |
+
+---
+
+### Link documentacion (externa)
 
 [documentacion link externo](https://google.com)
+
 ---   
