@@ -22,7 +22,7 @@ Malen Melipal villarreal - DNI: 38333320
 
 ### Resumen
 
-Título del trabajo:  SIGESA (sistema de gestión![alt](url) de salud)
+Título del trabajo:  SIGESA (sistema de gestión de salud)
 
 Tecnicatura Superior: TECNICATURA SUPERIOR EN Desarrollo Web y Aplicaciones Digitales
 
