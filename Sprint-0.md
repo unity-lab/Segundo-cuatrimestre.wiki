@@ -1,21 +1,21 @@
-# ceremonias / reuniones
+# Ceremonias / reuniones
 
 ---
 
 ### Ceremonia inicial 19/08/2025
 
-el dia 19 de agosto de 2025 se llevo a cabo la primer reunion inicial a traves de google meet, la cual no se dejo registro audiovisual
+El día 19 de agosto de 2025 se llevo a cabo la primer reunión inicial a través de google meet, la cual no se dejo registro audiovisual. Realizamos una puesta en común para unificar criterios de trabajo y repartimos tareas.
 
 ---
 
-### ceremonia 21/08/2025
+### Ceremonia 21/08/2025
 
-algo hicismos aca
+Nos reunimos para realizar un seguimiento de lo trabajado hasta el momento y resolvimos dudas. No dejamos registro audiovisual.
 
 ---
 
-### ceremonia 23/08/2025
+### Ceremonia 23/08/2025
+Nos volvimos a reunir para ultimar detalles y dejar todo preparado para la primer entrega. No dejamos registro audiovisual.
 
-algo haremos aca
 
 ---
