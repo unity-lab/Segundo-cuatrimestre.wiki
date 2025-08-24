@@ -34,8 +34,7 @@ La creciente necesidad de herramientas digitales para el seguimiento de la salud
 --- 
 
 ### Introduccion
-
-En ella se exponen los antecedentes, marco teórico o referencial y razones que motivaron el trabajo, situación problemática, o precisión del problema o necesidad, los objetivos e hipótesis. Debe quedar explícita la vinculación del proyecto presentado con los contenidos curriculares.
+La digitalización del cuidado de la salud ha generado la necesidad de herramientas tecnológicas que permitan un seguimiento efectivo de indicadores vitales. Este proyecto se centra en el desarrollo de una aplicación móvil proporciona información clara y accesible a los usuarios. La situación problemática surge de la dificultad de pacientes y profesionales para consolidar datos de manera confiable. Los objetivos son mejorar el monitoreo personal y facilitar la comunicación con profesionales de la salud. Se plantea la hipótesis de que el uso de la app aumenta la adherencia a hábitos saludables(Es decir, que los usuarios cumplan más fácilmente con sus hábitos saludables y tratamientos), integrando contenidos de programación, bases de datos y diseño de interfaces propios de la tecnicatura.
 
 ---
 
