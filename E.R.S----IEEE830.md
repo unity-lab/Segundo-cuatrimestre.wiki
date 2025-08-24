@@ -31,7 +31,7 @@ Cohorte: 2025
 Área: Proyecto Integrador I
 
 
-Resumen:
+
 La creciente necesidad de herramientas digitales para el seguimiento de la salud motivó el desarrollo de esta aplicación móvil. El proyecto comenzó con la identificación de requerimientos a partir de entrevistas con profesionales de la salud y encuestas a usuarios potenciales. Se ideó a grandes rasgos la arquitectura del sistema. Más adelante, cuando avancemos en el desarrollo del código, implementaremos la aplicación utilizando un enfoque ágil, con pruebas continuas para garantizar funcionalidad y usabilidad. Realizaremos pruebas de usuario para validar la experiencia y poder ajustar funcionalidades según la retroalimentación. Buscaremos concluir el proyecto con una aplicación funcional capaz de registrar y monitorear aspectos relacionados a la gestión de salud de manera segura y confiable, ofreciendo notificaciones personalizadas y reportes visuales. Este trabajo demuestra la viabilidad de soluciones tecnológicas accesibles para el cuidado de la salud, destacando la importancia de integrar la opinión de usuarios y expertos en cada etapa del desarrollo.
 
 --- 
