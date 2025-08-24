@@ -39,8 +39,7 @@ La digitalización del cuidado de la salud ha generado la necesidad de herramien
 ---
 
 ### situacion problematica
-
-Motivos por los cuales se opta por la realización de este proyecto. Qué demanda o vacancia cubre o mejora.
+El seguimiento constante de la salud personal es un desafío para muchos pacientes, especialmente aquellos con enfermedades crónicas o hábitos que requieren monitoreo diario. La información suele estar dispersa, los recordatorios se olvidan y los profesionales de la salud carecen de datos confiables y actualizados. Esta vacancia genera dificultades en la adherencia a tratamientos y en la prevención de complicaciones. La realización de esta aplicación móvil responde a la necesidad de facilitar el historial clínico, autocuidado y mejorando la comunicación entre usuarios y profesionales, cubriendo así una demanda tecnológica y sanitaria creciente.
 
 ---
 
