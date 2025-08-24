@@ -23,8 +23,11 @@ Malen Melipal villarreal - DNI: 38333320
 ### resumen
 
 Título del trabajo:  SIGESA (sistema de gestion salud)
+
 Tecnicatura Superior: TECNICATURA SUPERIOR EN Desarrollo Web y Aplicaciones Digitales
+
 Cohorte: 2025
+
 Área: Proyecto Integrador I
 
 
@@ -45,20 +48,28 @@ El seguimiento constante de la salud personal es un desafío para muchos pacient
 
 ### desarrollo
 
-Actividades llevadas a cabo durante la indagación, tecnologías utilizadas, diseño de las experiencias, recolección y elaboración de los datos, métodos empleados.
-Planificación y ejecución de proyectos tecnológicos.
+se han llevado a cabo las siguientes actividades:
+
+Planificacion de la APP, preparando historias de usuario en lluvia de ideas.
+
+Diagrama de clases.
+
+Diagrama entidad relacion
+
+Verificacion del cumplimiento del estandar impuesto por norma IEEE830
+.
 
 ---
 
 ### resultados obtenidos
 
-presentacion de resultados
+En este estadio del proyecto, principalmente en el codigo los resultados se circunscriben a la planificacion y la organizacion en el backlog
 
 ---
 
 ### conclusiones
 
-Constituyen las respuestas que propone el indagador para el problema con los datos recogidos, resultados obtenidos y propuesta teórica elaborada o aplicada. Deben redactarse en forma sencilla, exhibiendo concordancia con las hipótesis enunciadas, necesidades y objetivos planteados.
+no hay suficiente avance para establecer conclusiones, se veran reflejadas en el proximo sprint.
 
 ---
 
