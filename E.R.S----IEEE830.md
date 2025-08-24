@@ -22,13 +22,14 @@ Malen Melipal villarreal - DNI: 38333320
 
 ### resumen
 
-Cada resumen deberá contener:
- Título del trabajo:
- Tecnicatura Superior:
- Cohorte:
- Área: 	
- Subárea:
-El Resumen deberá describir en forma sintética la situación que motivó la indagación y todos los pasos seguidos en su desarrollo y conclusión. El resumen sirve para dar al lector una idea clara y completa sobre el trabajo. Su extensión no debe exceder las 200 palabras.
+Título del trabajo:  SIGESA (sistema de gestion salud)
+Tecnicatura Superior: TECNICATURA SUPERIOR EN Desarrollo Web y Aplicaciones Digitales
+Cohorte: 2025
+Área: Proyecto Integrador I
+
+
+Resumen:
+La creciente necesidad de herramientas digitales para el seguimiento de la salud motivó el desarrollo de esta aplicación móvil. El proyecto comenzó con la identificación de requerimientos a partir de entrevistas con profesionales de la salud y encuestas a usuarios potenciales. Se diseñó la arquitectura del sistema. Se implementó la aplicación utilizando un enfoque ágil, con pruebas continuas para garantizar funcionalidad y usabilidad. Se realizaron pruebas de usuario para validar la experiencia y se ajustaron funcionalidades según la retroalimentación. El proyecto concluyó con una aplicación funcional capaz de registrar y monitorear indicadores de salud de manera segura y confiable, ofreciendo notificaciones personalizadas y reportes visuales. Este trabajo demuestra la viabilidad de soluciones tecnológicas accesibles para el cuidado de la salud, destacando la importancia de integrar la opinión de usuarios y expertos en cada etapa del desarrollo.
 
 --- 
 
