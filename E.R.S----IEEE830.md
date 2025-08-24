@@ -1,6 +1,6 @@
-# SIGESA (sistema de gestion salud)
+# SIGESA (sistema de gestión de salud)
 
-a continuacion se da cumplimientos a los estandares impuestos por la norma ieee830 en el presente proyecto.
+A continuación se da cumplimientos a los estándares impuestos por la norma ieee830 en el presente proyecto.
 
 ---
 
@@ -20,7 +20,7 @@ Malen Melipal villarreal - DNI: 38333320
 
 ---
 
-### resumen
+### Resumen
 
 Título del trabajo:  SIGESA (sistema de gestión![alt](url) de salud)
 
@@ -41,7 +41,7 @@ La digitalización del cuidado de la salud ha generado la necesidad de herramien
 
 ---
 
-### situación problemática
+### Situación problemática
 El seguimiento constante de la salud personal así como el acceso rápido y fácil a ciertos aspectos de gran necesidad es un desafío para muchos pacientes, especialmente aquellos con enfermedades crónicas o hábitos que requieren monitoreo diario. La información suele estar dispersa, los recordatorios se olvidan y los profesionales de la salud carecen de datos confiables y actualizados. Esta vacancia genera dificultades en la adherencia a tratamientos y en la prevención de complicaciones. La realización de esta aplicación móvil responde a la necesidad de facilitar el historial clínico, autocuidado y mejorando la comunicación entre usuarios y profesionales, cubriendo así una demanda tecnológica y sanitaria creciente.
 
 ---
