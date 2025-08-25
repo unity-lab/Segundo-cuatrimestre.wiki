@@ -22,10 +22,6 @@ Nos volvimos a reunir para ultimar detalles y dejar todo preparado para la prime
 ### Ceremonia 24/08/2025
 Ultima reunión del Sprint donde grabamos el Sprint Review. Adjuntamos link del video.
 
----
-
-### Link documentacion (externa)
-
 [documentacion link externo](pegar link aca)
 
---- 
+---
