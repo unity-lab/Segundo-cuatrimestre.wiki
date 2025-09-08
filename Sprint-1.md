@@ -16,6 +16,10 @@ de esta forma se unifica el uso y criterios iguales para todos los miembros de l
 
 2. colocarse en el directorio donde se encuentra el archivo docker-compose.yml
 
-2. abrir un terminal o bash y ejecutar el comando docker-compose up para levantar los contenedores
+3. abrir un terminal o bash y ejecutar el comando docker-compose up para levantar los contenedores
+
+4. ejecutar en el navegador http://localhost:8080/ para ingresar al contenedor phpmyadmin
+
+5. colocar el usuario (root) y password (password_segura) para acceder al GUI (gestor)
 
 ---
