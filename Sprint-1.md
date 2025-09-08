@@ -6,3 +6,9 @@ se repartieron las tareas del sprint 1 de la materia full stack
 
 ---
 
+### Implementacion de docker en proyecto
+
+se hace uso de archivo .yml para la etapa de desarrollo aplicado al backend
+
+de esta forma se unifica el uso y criterios iguales para todos los miembros de la organizacion
+
