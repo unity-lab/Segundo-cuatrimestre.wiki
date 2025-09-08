@@ -12,3 +12,7 @@ se hace uso de archivo .yml para la etapa de desarrollo aplicado al backend
 
 de esta forma se unifica el uso y criterios iguales para todos los miembros de la organizacion
 
+1-instalar docker desktop en windows
+2-colocarse en el directorio donde se encuentra el archivo docker-compose.yml
+2-abrir un terminal o bash y ejecutar el comando docker-compose up para levantar los contenedores
+---
