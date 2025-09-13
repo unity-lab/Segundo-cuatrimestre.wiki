@@ -20,6 +20,6 @@ de esta forma se unifica el uso y criterios iguales para todos los miembros de l
 
 4. ejecutar en el navegador http://localhost:8080/ para ingresar al contenedor phpmyadmin
 
-5. colocar el usuario (root) y password (password_segura) para acceder al GUI (gestor)
+5. colocar el usuario (root) y password (que se encuentra en el archivo .env que vas a inventar a tu eleccion) para acceder al GUI (gestor)
 
 ---
