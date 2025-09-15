@@ -25,3 +25,13 @@ Ultima reunión del Sprint donde grabamos el Sprint Review. Adjuntamos link del 
 [documentacion link externo](pegar link aca)
 
 ---
+
+### Ceremonia 15/09/2025
+Ultima reunión del Sprint donde informamos que la integrante ya no formara parte de la materia por cuestiones de indole personal (trabajo)
+
+Matilde Maidana Sandoval
+DNI: 33948480
+CORREO: [dis.matilde.m@gmail.com](mailto:dis.matilde.m@gmail.com)
+GITHUB: Matilde-ms
+
+---
