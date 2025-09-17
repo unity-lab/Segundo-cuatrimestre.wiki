@@ -24,12 +24,18 @@ de esta forma se unifica el uso y criterios iguales para todos los miembros de l
 
 ---
 ### Reunion general 10/09
+
 Nos reunimos aproximadamente durante 40 mins con el objetivo de resolver algunas dudas respecto a las tareas individuales.
+
 ---
 ### Reunion parte del equipo 11/09
+
 Algunos integrantes del equipo avocados a la realización del frontend nos reunimos para unificar criterios y realizar algunas tareas entre todos.
+
 ---
 ### Reunion parte del equipo 14/09
+
 Algunos integrantes del equipo avocados a la realización del frontend nos reunimos nuevamente para continuar con la realización de algunas tareas entre todos.
+
 ---
-*Creemos que cabe destacar que además de las reuniones por Meet mencionadas, estuvimos diariamente en contacto a través de Whatsapp. Aún así, hemos detectado muchas falencias en nuestros métodos de organización que pretendemos mejorar para el próximo sprint.
+Creemos que cabe destacar que además de las reuniones por Meet mencionadas, estuvimos diariamente en contacto a través de Whatsapp. Aún así, hemos detectado muchas falencias en nuestros métodos de organización que pretendemos mejorar para el próximo sprint.
