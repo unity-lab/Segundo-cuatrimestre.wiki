@@ -33,6 +33,11 @@ Nos reunimos aproximadamente durante 40 mins con el objetivo de resolver algunas
 Algunos integrantes del equipo avocados a la realización del frontend nos reunimos para unificar criterios y realizar algunas tareas entre todos.
 
 ---
+### Reunion parte del equipo 13/09
+
+Algunos integrantes del equipo avocados a la realización del backend nos reunimos nuevamente para continuar con la realización de algunas tareas de manera conjunta.
+
+---
 ### Reunion parte del equipo 14/09
 
 Algunos integrantes del equipo avocados a la realización del frontend nos reunimos nuevamente para continuar con la realización de algunas tareas entre todos.
