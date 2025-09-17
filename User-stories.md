@@ -1,0 +1,1 @@
+En el siguiente link adjuntamos la planilla solicitada con las historias de usuario que hemos creado: https://docs.google.com/spreadsheets/d/1lSMz6QU8IV2z27yU9FziLlMuGP8Sk47-/edit?gid=1746160461#gid=1746160461
